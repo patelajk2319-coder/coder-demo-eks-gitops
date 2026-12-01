@@ -17,7 +17,7 @@ resource "kubernetes_namespace" "argocd" {
 # git-tracked, same treatment as an IRSA annotation.
 resource "kubernetes_secret" "argocd_repo" {
   metadata {
-    name      = "coder-demo-eks-repo"
+    name      = "coder-demo-eks-gitops-repo"
     namespace = kubernetes_namespace.argocd.metadata[0].name
     labels = {
       "argocd.argoproj.io/secret-type" = "repository"
@@ -25,7 +25,7 @@ resource "kubernetes_secret" "argocd_repo" {
   }
 
   data = {
-    url      = "https://github.com/patelajk2319-coder/coder-demo-eks.git"
+    url      = "https://github.com/patelajk2319-coder/coder-demo-eks-gitops.git"
     username = "x-access-token"
     password = var.argocd_github_token
   }

@@ -6,7 +6,7 @@ metadata:
 spec:
   project: platform
   source:
-    repoURL: https://github.com/patelajk2319-coder/coder-demo-eks.git
+    repoURL: https://github.com/patelajk2319-coder/coder-demo-eks-gitops.git
     targetRevision: gitops-migration
     path: manifests/coder
   destination:

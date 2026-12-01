@@ -83,8 +83,8 @@ coder licenses list
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/patelajk2319-coder/coder-demo-eks.git
-cd coder-demo-eks
+git clone https://github.com/patelajk2319-coder/coder-demo-eks-gitops.git
+cd coder-demo-eks-gitops
 ```
 
 ### 2. Create `.env` File
